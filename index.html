@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+
+        .topnav {
+            background-color: rgb(175, 215, 253);
+            overflow: hidden;
+        }
+
+        .topnav a {
+            text-decoration: none;
+            color: black;
+            padding: 20px 20px;
+            text-align: center;
+            text-transform: capitalize;
+            font-size: 18px;
+            float: left;
+        }
+
+        .topnav a:hover {
+            color: aliceblue;
+            background-color: black;
+        }
+
+        .topnav a:active {
+            background-color: rgb(61, 190, 126);
+            color: aliceblue;
+        }
+
+        header {
+            background: linear-gradient(to right, rgb(138, 215, 162), rgb(127, 185, 227));
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 40px;
+            color: rgb(21, 69, 53);
+        }
+
+        .animals {
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+            
+        }
+
+        .animals {
+            
+            width: 300%;
+            height: 100%;
+            transition: 0.5s ease-in-out;
+        }
+
+        .animals img {
+            height: 100px;
+            width: 20;
+            border-radius: 5px;
+            border: solid black;
+           
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgb(222, 222, 189);
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        #prev {
+            left: 10px
+        }
+
+        #next {
+            right: 10px;
+        }
+
+        .maincontent {
+            padding: 20px;
+        }
+
+        .section1 {
+            background-color: rgb(195, 236, 247);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgb(49, 2, 2);
+        }
+
+        .section2 {
+            background-color: rgb(178, 241, 224);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgb(49, 2, 2);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .section p {
+            line-height: 1.6;
+            color: rgb(61, 61, 61);
+        }
+
+        footer {
+            background-color: antiquewhite;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 15px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class=" topnav">
+        <a href="index.html">Home</a>
+        <a href="indexcarnivore.html">Carnivore</a>
+        <a href="indexomnivore.html">Omnivore</a>
+        <a href="indexherbivore.html">Herbivore</a>
+    </div>
+
+    <header>
+        <h1>Animals</h1>
+        <p>We are going to explore different types of animals</p>
+
+
+    </header>
+    Examples of Cornivore,Herbivore, and Omnivore animals
+        <div class="animals" id="animals">
+            <img src="https://png.pngtree.com/thumb_back/fh260/background/20241018/pngtree-the-mighty-roar-stunning-lion-shots-image_16415816.jpg" width="150" height="150"
+                alt="">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1200px-Cow_female_black_white.jpg" width="150" height="150" alt="">
+            <img src="https://whateats.com/wp-content/uploads/2014/12/What-Is-An-Omnivore1280x865.webp" width="150" height="150" alt="">
+            
+
+       
+    
+    <div class="maincontent">
+        <div class="section1" id="Herbivore">
+            <h2> What are Herbivore Animals ?</h2>
+            <p> Herbivorous animals, or herbivores, are animals whose primary diet consists of plants, including grass, leaves, fruits,
+            seeds, or nectar. They are primary consumers in the food chain and have evolved specialized anatomical and physiological
+            features to digest tough plant matter.</p>
+        </div>
+        <div class="section2" id="Carnivore">
+            <h2>What are Carnivore Animals ?</h2>
+            <p>A carnivore is an organism that primarily obtains its nutrition and energy requirements by consuming animal tissue, such
+            as meat, fat, and other soft tissues. This is in contrast to herbivores (plant-eaters) and omnivores (eaters of both
+            plants and animals).
+            </p>
+        </div>
+        <div class="section1" id="Omnivore">
+            <h2>What are Omnivore Animals?</h2>
+            <p>An omnivore is an animal that has evolved to eat both plant and animal matter to meet its nutritional requirements. The
+            word "omnivore" comes from the Latin omni (all or everything) and vorare (to devour or eat).
+            Omnivores demonstrate significant flexibility in their diets, adapting their food sources based on what is available in
+            their environment.</p>
+        </div>
+        
+
+    </div>
+    
+    <footer>
+        <h2>Exploring Animals</h2>
+        <p>&copy; 2025 Akshaya Arun all rights reserved</p>
+    </footer>
+
+
+
+</body>
+
+</html>
